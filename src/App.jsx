@@ -11,6 +11,7 @@ import {
   VolumeX,
   Star,
 } from "lucide-react";
+import { Analytics } from "@vercel/analytics/react";
 import "./App.css";
 
 const friendName = "KUMKUM";
@@ -456,6 +457,7 @@ function App() {
         </div>
       )}
 
+      <Analytics />
     </main>
   );
 }
